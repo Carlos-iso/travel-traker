@@ -10,8 +10,8 @@
 	--bg-w: #ffffff;
 	--bg-header: #0ea5e9;
 	--bg-gray: rgba(255, 255, 255, 0.2);
-    --tl-list-container: #334155;
-    --bg-li: #f8fafc;
+	--tl-list-container: #334155;
+	--bg-li: #f8fafc;
 	--bx-sh: rgba(0, 0, 0, 0.1);
 	--btn-hover: #0284c7;
 	--inputs: #ccc;
@@ -59,7 +59,7 @@ input {
 	border-radius: 6px;
 	font-size: 16px;
 	width: 100%;
-    outline: none;
+	outline: none;
 }
 
 .line-inputs {
@@ -83,28 +83,40 @@ button:hover {
 }
 
 .list-container {
-    padding: 0 20px 20px 20px;
+	padding: 0 20px 20px 20px;
 }
 
 .list-container h3 {
-    color: var(--tl-list-container);
-    margin-bottom: 15px;
-    font-size: 16px;
+	color: var(--tl-list-container);
+	margin-bottom: 15px;
+	font-size: 16px;
 }
 
 li {
-    background: var(--bg-li);
-    padding: 15px;
-    border-radius: 6px;
-    border-left: 4px solid var(--bg-header);
-    margin-bottom: 10px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 14px;
+	width: 100%;
+	background: var(--bg-li);
+	padding: 15px;
+	border-radius: 6px;
+	border-left: 4px solid var(--bg-header);
+	margin-bottom: 10px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-size: 14px;
 }
 
-li span.valor {
-    font-weight: bold;
-    color: var(--bg-header);
+li span.value {
+    margin-left: auto;
+    margin-right: 10px;
+	font-weight: bold;
+	color: var(--bg-header);
+}
+
+li button.btn-delete {
+    background: #ff0000;
+    margin-left: auto;
+}
+
+li button.btn-delete:hover {
+	background: #c70202;
 }
